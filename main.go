@@ -4,5 +4,9 @@ import "fmt"
 
 func main() {
 
-	fmt.Println("Hello, go-student")
+	fmt.Println(hello())
+}
+
+func hello() string {
+	return "Hello, Hello, Hello - go"
 }
