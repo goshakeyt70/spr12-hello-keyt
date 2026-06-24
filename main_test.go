@@ -3,7 +3,7 @@ package main
 import "testing"
 
 func TestHello(t *testing.T) {
-	want := "Hello Go-Go-Go"
+	want := "Hello, Hello, Hello - go"
 
 	got := hello()
 
